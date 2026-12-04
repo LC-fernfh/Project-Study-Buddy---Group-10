@@ -1,9 +1,9 @@
 ## Missverständnisse aus dem Video
-### 1. Missverständniss
+### 1. Missverständnis
 
-### 2. Missverständniss
+### 2. Missverständnis
 
-### 3. Missverständniss
+### 3. Missverständnis
 
 
 ## Transfer zum Study Buddy
