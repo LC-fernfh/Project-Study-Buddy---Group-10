@@ -3,11 +3,11 @@
 | Schritt | Anweisung                                                         | Was tatsächlich geschah                                                               |
 | ------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
 | 1       | Zwei Scheiben Brot holen, Buttermesser und Erdnussbutter besorgen | Anweisung brauchbar                                                                   |
-| 2       | Eine Scheibe Brot nehmen und mit dem Buttermesser bestreichen     | Brot wurde mit dem Messer **ohne Erdnussbutter** verschmiert                          |
+| 2       | Eine Scheibe Brot nehmen und mit dem Buttermesser bestreichen     | Brot wurde mit dem Messer auf dem Tisch **ohne Erdnussbutter** verschmiert            |
 | 3       | (implizit angenommen) Erdnussbutter aus dem Glas holen            | Fehlte – es wurde nicht gesagt, wie viel und wie die Erdnussbutter aus dem Glas kommt |
 | 4       | Marmelade auf die andere Brotseite verteilen                      | Marmeladentube wurde **ungeöffnet** auf das Brot gedrückt                             |
 | 5       | Beide Brotscheiben übereinanderlegen und abbeißen                 | Brote wurden **ohne** Erdnussbutter und Marmelade übereinandergelegt                  |
-|         | **Endresultat**                                                       | Unklar: welche Scheibe oben/unten liegt                                               |
+|         | **Endresultat**                                                   | Unklar: welche Scheibe oben/unten liegt, zwei unbeschmierte Brothälften.              |
 
 **Fazit**: Implizites Wissen ("das ist doch klar") nicht voraussetzen. Auch scheinbar triviale Zwischenschritte genau benennen.
 
@@ -27,12 +27,12 @@
 | Schritt | Anweisung                                                           | Was tatsächlich geschah                                                                         |
 | ------- | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
 | 1       | Zwei Toastbrote und Erdnussbutter holen                             | Funktionierte wunderbar                                                                         |
-| 2       | Deckel abschrauben, Messer in das Glas stecken                      | Wurde korrekt ausgeführt                                                                        |
-| 3       | Marmelade besorgen, Glas öffnen, viel Marmelade aufs Brot schmieren | "Viel" war keine konkrete Mengenangabe                                                          |
-| 4       | Buttermesser mit dem Erdnussglas nehmen und aufs Brot streichen     | **Das Glas selbst** wurde auf das Brot geschmiert, nicht das Messer mit Erdnussbutter           |
+| 2       | Deckel abschrauben, Messer in das Glas stecken                      | Wurde korrekt ausgeführt, Messer steckte im Erdnussbutterglas                                   |
+| 3       | Marmelade besorgen, Glas öffnen, viel Marmelade aufs Brot schmieren | "Viel" war keine konkrete Mengenangabe, es wurde sehr viel Marmelade verschmiert.               |
+| 4       | Buttermesser mit dem Erdnussglas nehmen und aufs Brot streichen     | **Das Glas selbst** wurde auf das Brot geschmiert, nicht das Messer mit Erdnussbutter.          |
 | 5       | Buttermesser nehmen, Marmelade auf das gesamte Brot schmieren       | Marmelade wurde auf **Vorder- und Rückseite** des Brotes geschmiert – Seite war nicht definiert |
 | 6       | Beide Scheiben übereinanderlegen                                    | Unklar, welche Seiten aufeinander liegen sollen                                                 |
-|         | **Endresultat**                                                         | Die Scheiben wurden unliebsam aufeinander gelegt.                                               |
+|         | **Endresultat**                                                     | Die Scheiben wurden unliebsam aufeinander gelegt.                                               |
 
 
 **Fazit:** Formulierungen eindeutig halten – Grammatik entscheidet darüber, ob das Glas oder das Messer das Werkzeug ist. Seiten (obere/untere Brotsseite) explizit benennen.
