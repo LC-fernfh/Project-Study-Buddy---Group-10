@@ -32,7 +32,7 @@
 | 4       | Buttermesser mit dem Erdnussglas nehmen und aufs Brot streichen     | **Das Glas selbst** wurde auf das Brot geschmiert, nicht das Messer mit Erdnussbutter.          |
 | 5       | Buttermesser nehmen, Marmelade auf das gesamte Brot schmieren       | Marmelade wurde auf **Vorder- und Rückseite** des Brotes geschmiert – Seite war nicht definiert |
 | 6       | Beide Scheiben übereinanderlegen                                    | Unklar, welche Seiten aufeinander liegen sollen                                                 |
-|         | **Endresultat**                                                     | Die Scheiben wurden unliebsam aufeinander gelegt.                                               |
+|         | **Endresultat**                                                     | Die Brotscheiben wurden unliebsam aufeinander gelegt.                                           |
 
 
 **Fazit:** Formulierungen eindeutig halten – Grammatik entscheidet darüber, ob das Glas oder das Messer das Werkzeug ist. Seiten (obere/untere Brotsseite) explizit benennen.
