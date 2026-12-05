@@ -39,16 +39,17 @@
 
 
 ## Transfer zum Study Buddy
-Ausgangsanforderung:
-Ausgangspunkt ist die Randbedingung REQ-005 „Einbindung in bestehende Prozesse“, Kategorie Business, Quelle Studienadministration, Status Entwurf). Sie besagt bisher lediglich, dass der Study Buddy in bestehende Studienprozesse eingebunden wird und keine Parallelstrukturen entstehen sollen.
+**Ausgangsanforderung:**
+Ausgangspunkt ist die Randbedingung REQ-005 „Einbindung in bestehende Prozesse“, Kategorie Business, Quelle Studienadministration, Status Entwurfa. Sie besagt bisher lediglich, dass der Study Buddy in bestehende Studienprozesse eingebunden wird und keine Parallelstrukturen entstehen sollen.
 
-Mögliche Missverständnisse:
+**Mögliche Missverständnisse:**
 Wie in der Exact Instructions Challenge führt diese vage Formulierung zu Interpretationsspielräumen. Es ist weder definiert, was „Einbindung“ technisch bedeutet (bloßer Link vs. Schnittstelle), noch welche konkreten Prozesse gemeint sind. Ohne genaue Abgrenzung könnte das Entwicklerteam eine eigene Wissensdatenbank anlegen, was genau jene doppelte Datenpflege und widersprüchlichen Auskünfte erzeugt, die verhindert werden sollen. Zudem fehlt ein objektives Kriterium zur Überprüfung.
 Verbesserte Anforderung als User Story
 
-Um dies zu präzisieren, lautet die überarbeitete User Story: 
+**Um dies zu präzisieren, lautet die überarbeitete User Story:** 
 Als Mitarbeiter:in der Studienadministration möchte ich, dass der Study Buddy bei organisatorischen Fragen ausschließlich auf bestehende Quellen Online Campus, Studienhandbuch, Ticketsystem verweist bzw. diese über Schnittstellen abruft, ohne eigene Inhaltsdatenbanken oder Kontaktkanäle aufzubauen, damit Studierende verlässliche Auskünfte erhalten und kein doppelter Pflegeaufwand entsteht.
-Überprüfbarkeit und Akzeptanzkriterien
+
+**Überprüfbarkeit und Akzeptanzkriterien:**
 Die Anforderung ist überprüfbar, wenn der Study Buddy erstens keine eigenen Kopien von Fristen oder Zuständigkeiten speichert Single Source of Truth, zweitens Anfragen direkt an bestehende Support-Kanäle übergibt, drittens per Single Sign-On im Online Campus integriert ist und viertens von der Studienadministration anhand von zehn definierten Standard-Anwendungsfällen erfolgreich getestet wurde.
 
 
