@@ -54,3 +54,4 @@ Die Anforderung ist überprüfbar, wenn der Study Buddy erstens keine eigenen Ko
 
 
 ## Reflexion
+Die Übung hat uns gezeigt, dass Anforderungen nicht an fehlendem Fachwissen scheitern, sondern an stillschweigenden Annahmen: Was für die Auftraggeber:innen selbstverständlich ist, wird bei wörtlicher Umsetzung schnell zu einem völlig anderen Ergebnis. Für das Requirements Engineering nehmen wir deshalb mit, Anforderungen vollständig, eindeutig formuliert und mit konkreten Mengen bzw. Grenzen zu beschreiben und sie durch überprüfbare Akzeptanzkriterien abzusichern. Außerdem lohnt es sich die Anforderungen aus der Sicht der Umsetzenden gegenzulesen, um Interpretationsspielräume früh zu erkennen.
